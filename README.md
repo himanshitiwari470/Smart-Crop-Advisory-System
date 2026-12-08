@@ -66,17 +66,15 @@ This project integrates three machine learning modules into a single advisory sy
 ## 📂 Project Structure
 
 ```text
-Smart-Crop-Advisory-System/
-│
-├── Dataset/
-│   ├── Crop_reccomendation.csv
-│   ├── Crop_Production.csv
-│   └── datafile.csv
-│
-├── Notebooks/
-│   └── Smart_Crop_Advisory_System.ipynb
-│
-└── README.md
+Smart-Crop-Advisory-System
+ Dataset - 
+    Crop_reccomendation.csv
+    Crop_Production.csv
+    datafile.csv
+
+ Notebooks -
+   Smart_Crop_Advisory_System.ipynb
+   README.md
 ```
 
 ---
