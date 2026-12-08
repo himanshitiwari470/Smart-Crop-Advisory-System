@@ -74,7 +74,7 @@ Smart-Crop-Advisory-System
 
  Notebooks -
    Smart_Crop_Advisory_System.ipynb
-   README.md
+ README.md
 ```
 
 ---
