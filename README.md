@@ -66,18 +66,22 @@ This project integrates three machine learning modules into a single advisory sy
 ## 📂 Project Structure
 
 ```text
-Smart-Crop-Advisory-System
- Dataset - 
-    Crop_reccomendation.csv
-    Crop_Production.csv
-    datafile.csv
-
- Notebooks -
-   Smart_Crop_Advisory_System.ipynb
- README.md
+Smart-Crop-Advisory-System/
+│
+├── Crop_Production.csv
+├── Crop_reccomendation.csv
+├── datafile.csv
+├── Smart_Crop_Advisory_System.ipynb
+└── README.md
 ```
 
----
+### File Description
+
+- **Crop_Production.csv** – Agricultural crop production dataset.
+- **Crop_reccomendation.csv** – Crop recommendation dataset.
+- **datafile.csv** – Additional agricultural dataset.
+- **Smart_Crop_Advisory_System.ipynb** – Jupyter Notebook containing project implementation.
+- **README.md** – Project documentation.
 
 ##  Installation and Setup
 
